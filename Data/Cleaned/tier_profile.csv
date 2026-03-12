@@ -1,0 +1,4 @@
+engagement_tier,active_days,avg_steps,avg_calories,avg_sleep_minutes,steps_std,sleep_std
+Low,23.55,6669.28,2142.01,338.15,3474.92,100.95
+Medium,30.91,6218.86,2047.36,406.81,3035.04,111.81
+High,31.0,9669.67,2657.96,381.91,3871.43,95.39

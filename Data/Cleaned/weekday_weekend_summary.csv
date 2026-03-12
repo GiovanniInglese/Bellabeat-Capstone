@@ -1,0 +1,7 @@
+engagement_tier,day_type,avg_steps,avg_calories
+Low,Weekday,6673.64,2170.92
+Low,Weekend,7274.77,2199.48
+Medium,Weekday,6252.16,2039.65
+Medium,Weekend,6099.82,2054.5
+High,Weekday,9826.92,2660.42
+High,Weekend,9217.58,2650.9
